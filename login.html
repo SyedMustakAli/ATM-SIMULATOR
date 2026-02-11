@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - ATM System</title>
+  <link href="home_styles.css" rel="stylesheet">
+  <style>body {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  animation: fadeIn 1s ease-out;
+}
+
+/* Login Form Slide-in Effect */
+.login-container {
+  animation: slideIn 1s ease-out;
+}
+
+/* Input Fields Focus Style */
+.input-group input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Button Gradient & Hover Effect */
+.btn-submit {
+  background: linear-gradient(135deg, #0b0b0b, #333);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-submit:hover {
+  background: linear-gradient(135deg, #0056b3, #0b0b0b);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Link Hover Effect */
+.signup-link a:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
+</style>
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1> APJ ATM</h1>
+    <div class="header-links">
+    <a href="index.html">Home</a> |
+    <a href="login.html">Login</a> |
+    <a href="signup.html">Sign Up</a> 
+    
+    </div>
+  </header>
+
+
+
+  <!-- Main content and login section inside a box -->
+  <div class="main-container">
+    <div class="content-login-box">
+      <!-- Left Section: Content Area -->
+      <div class="content-section" id="contentSection">
+        
+      </div>
+
+    
+      <div class="login-container">
+        <h2>Login </h2>
+        <br>
+
+        <div class="input-group">
+            <label for="cardNumber">Card Number</label>
+            <input type="text" id="cardNumber" style="width: 70%; height: 20%;" placeholder="Enter your card number" required>
+        </div>
+
+
+        <div class="input-group">
+            <label for="pin">PIN</label><br>
+            <input type="password" id="pin" style="width: 70%; height: 20%;" placeholder="Enter your PIN" required><br>
+          <button class="forgot-password-btn" onclick="forgotPassword()">Forgot PIN?</button>
+        </div>
+
+        <button class="btn-submit" onclick="login()">Login</button>
+        <br>
+
+        <!-- Update the link to the new sign-up page -->
+        <div class="signup-link">
+            <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <script>
+
+  </script>
+   <script src="script.js"></script>
+</body>
+</html>
